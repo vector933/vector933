@@ -14,10 +14,13 @@ I'm a final-year B.E. student in **Artificial Intelligence & Machine Learning** 
 ### 🤝 Connect with Me
 
 <p align="left">
+  <a href="mailto:1rn23ci032.ayushkumar@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
   <a href="https://github.com/vector933">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
-  <!-- Add your LinkedIn and email links here -->
+  <!-- Add your LinkedIn link here -->
 </p>
 
 ---
